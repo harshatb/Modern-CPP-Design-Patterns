@@ -1,0 +1,15 @@
+class Logger {
+public:
+    void log() {
+        cout << "Logging data\n";
+    }
+};
+
+class EVTModule {
+public:
+    void performTest(Logger &log) {
+        log.log();
+
+
+         }
+};

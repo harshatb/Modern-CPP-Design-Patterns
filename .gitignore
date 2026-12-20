@@ -1,0 +1,13 @@
+@"
+build/
+.vs/
+.vscode/
+out/
+*.exe
+*.obj
+*.pdb
+*.dll
+*.log
+*.user
+*.zip
+"@ | Set-Content -Encoding ascii .gitignore

@@ -1,0 +1,13 @@
+class VehicleModule {
+public:
+    void start() {
+        cout << "Vehicle module started\n";
+    }
+};
+
+class EVTModule : public VehicleModule {
+public:
+    void runTest() {
+        cout << "Running EVT test\n";
+    }
+};

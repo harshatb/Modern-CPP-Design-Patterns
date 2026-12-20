@@ -1,0 +1,16 @@
+class Sensor {
+public:
+    void read() {
+        cout << "Sensor reading\n";
+    }
+};
+
+class EVTSystem {
+private:
+    Sensor *sensor;
+
+public:
+    EVTSystem(Sensor *s) {
+        sensor = s;
+    }
+};

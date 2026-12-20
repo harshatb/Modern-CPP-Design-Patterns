@@ -1,0 +1,16 @@
+class DiagnosticManager {
+public:
+    void checkFault() {
+        cout << "Checking faults\n";
+    }
+};
+
+class EVTECU {
+private:
+    DiagnosticManager diag;         // strong ownership
+
+public:
+    void runDiag() {
+        diag.checkFault();
+    }
+};
